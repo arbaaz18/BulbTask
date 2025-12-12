@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+img {
+  height: 400px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 25px;
+  border-radius: 10px;
+  color: red;
+  background-color: yellow;
+}
